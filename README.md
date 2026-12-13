@@ -2,6 +2,10 @@
 
 Highlight a Python module name in the editor, right-click → **Show Documentation**, and the extension opens the module's documentation page in your browser.
 
+![Select a module name, right-click, choose Show Documentation, and its docs open in VS Code](images/demo.gif)
+
+*The demo opens pages inside VS Code, with `"pymanual.browser": "internal"`. By default they open in your system browser.*
+
 Accepts import names (`json`, `os.path`, `numpy`) and distribution names (`pytest-cov`, `PyYAML`).
 
 ## Requirements
